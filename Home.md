@@ -1,4 +1,4 @@
-Welcome to the BridgeMaker wiki!  
+Welcome to the Bridge Maker wiki!  
 
 This is a Minecraft Forge mod.  
 It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bridge-maker).
