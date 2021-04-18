@@ -1,0 +1,3 @@
+- Added a CLIENT Config Added Config for changing creative tab between BridgeMaker and Redstone Tab. The config can be found in the config directory and is named "bridge_maker-client.toml".
+- Updated mod metadata
+- Enabled doors to be placed by Bridge Maker
