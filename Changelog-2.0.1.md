@@ -1,0 +1,1 @@
+- Fixed Mining of Bridge Maker, a wooden Pickaxe or better is now needed to mine it
