@@ -1,0 +1,1 @@
+- #2: Fix that after reloading a world, items in an inactive bridge maker were gone
